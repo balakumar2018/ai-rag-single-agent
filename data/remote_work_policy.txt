@@ -1,0 +1,9 @@
+Remote Work Policy
+Company: DemoTech (fictional sample)
+
+Eligible employees may work remotely up to 3 days per week.
+Employees must work from the office on Tuesdays and Thursdays.
+Core collaboration hours are 10:00 AM to 4:00 PM local time.
+Remote work requests require manager approval.
+The company provides a one-time home-office equipment allowance of INR 15000.
+This document is fictional test data for a RAG application.

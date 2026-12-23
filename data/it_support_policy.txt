@@ -1,0 +1,10 @@
+IT Support and Security Policy
+Company: DemoTech (fictional sample)
+
+Employees submit IT support tickets through the internal help desk portal.
+Standard support hours are Monday to Friday, 9:00 AM to 6:00 PM local time.
+Critical production incidents should be reported immediately to the on-call engineer.
+All employees must enable multi-factor authentication (MFA) on company accounts.
+Company passwords must not be shared with coworkers or entered into unapproved websites.
+Lost company laptops must be reported to IT Security within 1 hour of discovery.
+This document is fictional test data for a RAG application.
