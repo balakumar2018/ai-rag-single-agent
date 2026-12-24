@@ -3,9 +3,6 @@ from pathlib import Path
 
 import chromadb
 from openai import OpenAI
-from dotenv import load_dotenv
-
-load_dotenv()
 
 client = OpenAI(timeout=30, max_retries=2)
 

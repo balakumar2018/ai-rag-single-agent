@@ -2,13 +2,10 @@ import os
 import secrets
 from pathlib import Path
 
-from dotenv import load_dotenv
 from fastapi import FastAPI, Header, HTTPException
 from fastapi.responses import FileResponse
 from fastapi.staticfiles import StaticFiles
 from pydantic import BaseModel, Field
-
-load_dotenv()
 
 from app.agent import agent
 
